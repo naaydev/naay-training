@@ -1,0 +1,5 @@
+author: NaayDev
+name: ${project.artifactId}
+version: 1.0.0
+depend: [NaayCore]
+main: naay.dev.training.Main
